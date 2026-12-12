@@ -1,0 +1,413 @@
+:root {
+    --navy: #102a43;
+    --blue: #2686d9;
+    --pale: #eef6fc;
+    --ink: #203449;
+    --muted: #718096;
+    --line: #e3eaf0;
+    --white: #fff;
+    --green: #2e9d70
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body{
+     background-color: var(--ink);
+}
+.main{
+   
+    margin: 40px auto ;
+    background-color: black;
+    border-radius: 20px;
+    width: 88vw;
+    max-height: fit-content;
+    padding-bottom: 20px;
+}
+.nav {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;           
+  padding: 20px 40px;             
+}
+a{
+
+    text-decoration: none;
+    color: var(--pale);
+}
+.n1{
+    color: var(--white) ;
+}
+.n2 {
+  display: flex;
+  gap: 30px;
+  color: var(--pale);
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 500px;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50px;
+    transform: translateY(-50%);
+
+    color: white;
+    z-index: 2;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.3),
+        transparent
+    );
+
+    z-index: 1;
+}
+#color{
+    color: var(--blue);
+}
+i{
+    color: #eef6fc;
+}
+
+/* SEARCH BAR */
+
+.flight-search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(5, 20, 37, 0.85);
+    border: 1px solid #63778e;
+    border-radius: 22px;
+
+    padding: 12px;
+    gap: 10px;
+
+    backdrop-filter: blur(10px);
+}
+
+.destination-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.destination-heading h2 {
+    font-size: 22px;
+    color: white;
+}
+
+.destination-heading a {
+    color: #348cff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+/* DESTINATION CARDS */
+
+.destination-card {
+    background: #071421;
+    border: 1px solid #34475c;
+    border-radius: 20px;
+    overflow: hidden;
+    padding-bottom: 12px;
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-6px);
+    border-color: #287df5;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+}
+
+.destination-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.destination-info h3 {
+    font-size: 18px;
+    margin: 3px 0;
+    color: white;
+}
+
+.destination-info p {
+    font-size: 13px;
+    color: #b6c3d2;
+    margin: 3px 0;
+}
+
+.destination-card button {
+    display: block;
+    margin: 8px auto 0;
+    padding: 10px 22px;
+
+    background: transparent;
+    color: white;
+
+    border: 1.5px solid #3189ff;
+    border-radius: 30px;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.destination-card button:hover {
+    background: #1259f5;
+}
+
+/* Main search bar */
+
+.flight-search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 90%;
+    margin: 30px auto;
+
+    padding: 12px 15px;
+
+    background: rgba(10, 25, 45, 0.85);
+    border: 1px solid rgba(180, 210, 240, 0.4);
+
+    border-radius: 22px;
+
+    backdrop-filter: blur(12px);
+}
+
+/* Individual search sections */
+
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 20px;
+
+    border-right: 1px solid #718096;
+
+    flex: 1;
+    min-width: 0;
+
+    color: white;
+}
+
+/* Icons */
+
+.search-item i {
+    color: #eaf4ff;
+    font-size: 18px;
+}
+
+/* Input and select */
+
+.search-item input,
+.search-item select {
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: white;
+    font-size: 14px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+/* Placeholder */
+
+.search-item input::placeholder {
+    color: #aab8c9;
+}
+
+/* Dropdown options */
+
+.search-item select option {
+    background: #102a43;
+    color: white;
+}
+
+/* Date input */
+
+.search-item input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Search button */
+
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: #1260f5;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 15px 25px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.search-btn:hover {
+    background: #2878ff;
+}
+.row-1 {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin: 30px;
+}
+
+
+
+<!--.popular-destinations-->
+/* POPULAR DESTINATIONS SECTION */
+
+.popular-destinations {
+    width: 90%;
+   margin: 20px;
+  
+    color: white;
+}
+
+
+/* HEADING */
+
+.destination-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+    margin-bottom: 20px;
+}
+
+.destination-heading h2 {
+    font-size: 24px;
+    color: white;
+}
+
+.destination-heading a {
+    color: #2686d9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* INDIVIDUAL CARD */
+
+.destination-card {
+    flex: 1;
+    background: rgba(5, 20, 38, 0.9);
+    border: 1px solid rgba(180, 210, 240, 0.3);
+    border-radius: 18px;
+    overflow: hidden;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* CARD IMAGE */
+
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* CARD INFORMATION */
+
+.destination-info {
+    padding: 18px;
+    color: white;
+     display: block; 
+}
+
+.destination-info h3 {
+    font-size: 21px;
+    margin: 0 0 8px;
+}
+
+.destination-info p {
+    font-size: 14px;
+    color: #c5d2e0;
+    line-height: 1.5;
+}
+
+
+/* BOOK FLIGHT BUTTON */
+
+.destination-info button {
+    background: transparent;
+    color: white;
+
+    border: 1px solid #2686d9;
+    border-radius: 25px;
+
+    padding: 10px 25px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    margin-top: 10px;
+
+    transition: 0.3s ease;
+}
+
+
+/* HOVER EFFECTS */
+
+.destination-card:hover {
+    transform: translateY(-7px);
+}
+
+.destination-info button:hover {
+    background: #2686d9;
+}

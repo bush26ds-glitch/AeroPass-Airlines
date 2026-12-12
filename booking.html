@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aeropass | Book Your Flight</title>
+    <link rel="stylesheet" href="./booking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <div class="main">
+
+        <!--navigation bar-->
+        <div class="navbar">
+            <nav>
+                <div class="nav">
+                    <div class="n1">AEROPASS <i class="fa-solid fa-plane"></i></div>
+                    <div class="n2">
+                        <a href="./home.html">Home</a>
+                        <a href="./home.html#services">Our Service</a>
+                        <a href="./home.html#contact">Contact us</a>
+                        <a href="./explore.html">Explore Flights</a>
+                    </div>
+                   
+                </div>
+            </nav>
+        </div>
+
+        <div class="booking-page">
+            <h2 id="title">Passenger Details</h2>
+            <p id="info"></p>
+
+            <div class="steps">
+                <span>1. Details</span>
+                <span>2. Seats</span>
+                <span>3. Payment</span>
+            </div>
+
+            <!--step 1: details-->
+            <form class="booking-card step" id="details-form">
+                <div class="field-row">
+                    <label>Travel Date
+                        <input type="date" id="travel-date" required>
+                    </label>
+                    <label>Passengers
+                        <select id="passenger-count">
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div id="passenger-fields"></div>
+
+                <h3>Contact Information</h3>
+                <label>Email
+                    <input type="email" required placeholder="you@example.com">
+                </label>
+                <label>Phone
+                    <input type="tel" required placeholder="+92 300 1234567">
+                </label>
+
+                <button type="submit" class="step-btn">Continue to Seats →</button>
+            </form>
+
+            <!--step 2: seats-->
+            <div class="booking-card step hidden">
+                <div class="legend">
+                    <span><i class="box"></i> Available</span>
+                    <span><i class="box selected"></i> Selected</span>
+                    <span><i class="box booked"></i> Booked</span>
+                </div>
+
+                <div id="seats"></div>
+
+                <button type="button" class="step-btn back" data-step="0">← Back</button>
+                <button type="button" class="step-btn" id="to-payment">Continue to Payment →</button>
+            </div>
+
+            <!--step 3: payment-->
+            <form class="booking-card step hidden" id="payment-form">
+                <div id="summary"></div>
+                
+
+                <label>Name on Card
+                    <input type="text" required>
+                </label>
+                <label>Card Number
+                    <input type="text" inputmode="numeric" required placeholder="1111 2222 3333 4444"
+                           pattern="[0-9]{4} ?[0-9]{4} ?[0-9]{4} ?[0-9]{4}">
+                </label>
+                <div class="field-row">
+                    <label>Expiry
+                        <input type="month" id="expiry" required>
+                    </label>
+                    <label>CVV
+                        <input type="password" inputmode="numeric" required pattern="[0-9]{3}" maxlength="3">
+                    </label>
+                </div>
+
+                <button type="button" class="step-btn back" data-step="1">← Back</button>
+                <button type="submit" class="step-btn">Pay Now</button>
+            </form>
+
+            <!--confirmation-->
+            <div class="booking-card step hidden">
+                <h3>✓ Booking Confirmed</h3>
+                <p id="ticket"></p>
+                <a href="./home.html"><button type="button" class="step-btn">Back to Home</button></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

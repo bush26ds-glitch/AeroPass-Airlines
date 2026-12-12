@@ -1,0 +1,263 @@
+/* BOOKING PAGE */
+:root {
+    --navy: #102a43;
+    --blue: #2686d9;
+    --pale: #eef6fc;
+    --ink: #203449;
+    --white: #fff;
+}
+
+body {
+    background-color: var(--ink);
+}
+
+.main {
+    margin: 40px auto;
+    background-color: black;
+    border-radius: 20px;
+    width: 88vw;
+    padding-bottom: 20px;
+}
+
+/* NAVBAR */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--pale);
+}
+
+.n1 { color: var(--white); }
+.n1 i { color: var(--pale); }
+
+.n2 {
+    display: flex;
+    gap: 30px;
+}
+
+
+/* HEADING AND CARD */
+.booking-page {
+    color: white;
+    text-align: center;
+    padding: 30px 5%;
+}
+
+.booking-page h2 {
+    font-size: 30px;
+    font-family: Georgia, serif;
+    margin-bottom: 8px;
+}
+
+#info {
+    color: #c5d2e0;
+    font-size: 15px;
+}
+
+.booking-card {
+    width: 420px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: left;
+    background: rgba(5, 20, 38, 0.9);
+    border: 1px solid rgba(180, 210, 240, 0.3);
+    border-radius: 18px;
+}
+
+.booking-card h3 {
+    color: #298fdf;
+    font-family: Georgia, serif;
+}
+
+/* STEPS */
+.hidden { display: none !important; }
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.steps span {
+    padding: 8px 16px;
+    border: 1px solid rgba(180, 210, 240, 0.3);
+    border-radius: 25px;
+    color: #c5d2e0;
+}
+
+.steps span.active {
+    background: #2686d9;
+    border-color: #2686d9;
+    color: white;
+}
+
+/* FORM */
+.booking-card label {
+    display: block;
+    margin-bottom: 14px;
+    font-size: 13px;
+    color: #c5d2e0;
+}
+
+.booking-card input,
+.booking-card select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 6px;
+    padding: 11px 12px;
+    background: #061426;
+    color: white;
+    border: 1px solid #263b50;
+    border-radius: 9px;
+    color-scheme: dark;
+}
+
+.booking-card input:focus,
+.booking-card select:focus {
+    outline: none;
+    border-color: #2686d9;
+}
+
+.field-row {
+    display: flex;
+    gap: 12px;
+}
+
+.field-row label {
+    flex: 1;
+    min-width: 0;
+}
+
+/* SEATS */
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 13px;
+    color: #c5d2e0;
+}
+
+.legend .box {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 6px;
+    vertical-align: middle;
+    border: 1px solid #2686d9;
+    border-radius: 4px;
+}
+
+.legend .box.selected { background: #2686d9; }
+.legend .box.booked { background: #444; border-color: #444; }
+
+#seats {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.seat {
+    height: 45px;
+    background: transparent;
+    color: white;
+    border: 1px solid #2686d9;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.seat:hover { background: rgba(38, 134, 217, 0.4); }
+.seat.selected { background: #2686d9; }
+
+.seat.booked {
+    background: #444;
+    border-color: #444;
+    cursor: not-allowed;
+}
+
+/* BUTTONS AND SUMMARY */
+.step-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid #2686d9;
+    border-radius: 25px;
+    padding: 12px 22px;
+    margin: 8px 4px 0 0;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.step-btn:hover { background: #2686d9; }
+
+
+
+#summary,
+#ticket {
+    line-height: 1.8;
+    font-size: 14px;
+    white-space: pre-line;
+}
+
+
+
+/* picture*/
+/* MAKE THE BOOKING PAGE MORE ATTRACTIVE */
+
+/* sky photo with a dark layer, so the text stays readable */
+.booking-page {
+    background:
+        linear-gradient(rgba(2, 14, 29, 0.6), rgba(2, 14, 29, 0.85)),
+        url("./images/Sunlit Flight Above the Clouds.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 600px;
+    border-radius: 0 0 20px 20px;
+}
+
+/* bigger heading, like the other pages */
+.booking-page h2 {
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+/* glass effect card */
+.booking-card {
+    width: 520px;
+    background: rgba(5, 20, 38, 0.75);
+    backdrop-filter: blur(12px);
+    border-top: 4px solid #2686d9;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* main buttons filled with blue */
+.step-btn {
+    background: #1260f5;
+    border-color: #1260f5;
+    transition: 0.3s;
+}
+
+.step-btn:hover {
+    background: #2878ff;
+    transform: translateY(-3px);
+}
+
+/* back button stays outlined */
+.step-btn.back {
+    background: transparent;
+    border-color: #2686d9;
+}
+
+
+
+

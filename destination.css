@@ -1,0 +1,255 @@
+:root {
+    --navy: #102a43;
+    --blue: #2686d9;
+    --pale: #eef6fc;
+    --ink: #203449;
+    --muted: #718096;
+    --line: #e3eaf0;
+    --white: #fff;
+    --green: #2e9d70
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body{
+     background-color: var(--ink);
+}
+.main{
+   
+    margin: 40px auto ;
+    background-color: black;
+    border-radius: 20px;
+    width: 88vw;
+    max-height: fit-content;
+    padding-bottom: 20px;
+}
+.nav {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;           
+  padding: 20px 40px;             
+}
+a{
+
+    text-decoration: none;
+    color: var(--pale);
+}
+.n1{
+    color: var(--white) ;
+}
+.n2 {
+  display: flex;
+  gap: 30px;
+  color: var(--pale);
+}
+
+
+i{
+    color: #eef6fc;
+}
+
+.destination-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.destination-heading h2 {
+    font-size: 22px;
+    color: white;
+}
+
+
+/* DESTINATION CARDS */
+
+.destination-card {
+    background: #071421;
+    border: 1px solid #34475c;
+    border-radius: 20px;
+    overflow: hidden;
+    padding-bottom: 12px;
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-6px);
+    border-color: #287df5;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    display: block;
+}
+
+.destination-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.destination-info h3 {
+    font-size: 18px;
+    margin: 3px 0;
+    color: white;
+}
+
+.destination-info p {
+    font-size: 13px;
+    color: #b6c3d2;
+    margin: 3px 0;
+}
+
+.destination-card button {
+    display: block;
+    margin: 8px auto 0;
+    padding: 10px 22px;
+
+    background: transparent;
+    color: white;
+
+    border: 1.5px solid #3189ff;
+    border-radius: 30px;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.destination-card button:hover {
+    background: #1259f5;
+}
+
+
+
+<!--.popular-destinations-->
+/* POPULAR DESTINATIONS SECTION */
+
+.popular-destinations {
+    width: 90%;
+   margin: 20px;
+  
+    color: white;
+}
+
+
+/* HEADING */
+
+.destination-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+    margin-bottom: 20px;
+}
+
+.destination-heading h2 {
+    font-size: 24px;
+    color: white;
+}
+
+
+/* THREE DESTINATION CARDS */
+
+.row-one {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+     margin-left: 20px;
+    margin-right: 20px;
+      margin-bottom: 30px;
+}
+.row-2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+     margin-left: 20px;
+    margin-right: 20px;
+      margin-bottom: 30px;
+}
+.row-3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+     margin-left: 20px;
+    margin-right: 20px;
+      margin-bottom: 30px;
+}
+
+
+/* INDIVIDUAL CARD */
+
+.destination-card {
+    flex: 1;
+    background: rgba(5, 20, 38, 0.9);
+    border: 1px solid rgba(180, 210, 240, 0.3);
+    border-radius: 18px;
+    overflow: hidden;
+
+    transition: transform 0.3s ease;
+}
+
+
+/* CARD IMAGE */
+
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* CARD INFORMATION */
+
+.destination-info {
+    padding: 18px;
+    color: white;
+     display: block; 
+}
+
+.destination-info h3 {
+    font-size: 21px;
+    margin: 0 0 8px;
+}
+
+.destination-info p {
+    font-size: 14px;
+    color: #c5d2e0;
+    line-height: 1.5;
+}
+
+
+/* BOOK FLIGHT BUTTON */
+
+.destination-info button {
+    background: transparent;
+    color: white;
+
+    border: 1px solid #2686d9;
+    border-radius: 25px;
+
+    padding: 10px 25px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    margin-top: 10px;
+
+    transition: 0.3s ease;
+}
+
+
+/* HOVER EFFECTS */
+
+.destination-card:hover {
+    transform: translateY(-7px);
+}
+
+.destination-info button:hover {
+    background: #2686d9;
+}
